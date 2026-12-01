@@ -1,0 +1,10 @@
+Network,Module,Size,LH,RH,TopRegions
+SC,1,21,0,21,"lateralorbitofrontal, postcentral, insula"
+SC,2,47,23,24,"superiorfrontal, rostralmiddlefrontal, caudalmiddlefrontal"
+SC,3,41,23,18,"precentral, precuneus, paracentral"
+SC,4,45,0,45,"inferiorparietal, lateraloccipital, superiorparietal"
+SC,5,11,11,0,"lateralorbitofrontal, insula, parsorbitalis"
+SC,6,54,54,0,"superiorparietal, inferiorparietal, lateraloccipital"
+FC,1,92,47,45,"superiorfrontal, inferiorparietal, rostralmiddlefrontal"
+FC,2,80,42,38,"precentral, postcentral, superiortemporal"
+FC,3,47,22,25,"lateraloccipital, superiorparietal, lingual"
