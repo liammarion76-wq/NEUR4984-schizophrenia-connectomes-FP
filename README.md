@@ -4,7 +4,7 @@ NEUR 4984 final project: Liam Marion, Nithya Ramani,  Bonnie Mchone
 **Question:** Do structural connectivity (SC) alterations in schizophrenia
 co-localize with functional connectivity (FC) alterations?
 
-## Data (not in this repo, too large)
+## Data 
 Download from Zenodo (Vohryzek et al., 2020, CC BY 4.0):
 https://zenodo.org/records/3758534
 Put `27_SCHZ_CTRL_dataset.mat` in `data/`.
