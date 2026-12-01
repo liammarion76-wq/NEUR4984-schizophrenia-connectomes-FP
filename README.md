@@ -22,7 +22,7 @@ Atlas files: from https://github.com/jvohryzek/bert4lausanne2008, put
   put in `functions/freesurfer_matlab/`
 
 ## Running
-Open `scripts/main.m` and change `` and the BCT path at the top
+Open each script file and change `` and the BCT path at the top
 to your own folders, then run section by section.
 
 ## Status
